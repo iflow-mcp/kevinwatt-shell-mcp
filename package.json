@@ -1,5 +1,5 @@
 {
-  "name": "@kevinwatt/shell-mcp",
+  "name": "@iflow-mcp/kevinwatt-shell-mcp",
   "version": "0.4.17",
   "description": "Shell command execution MCP server",
   "publishConfig": {
